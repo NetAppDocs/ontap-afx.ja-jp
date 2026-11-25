@@ -17,7 +17,7 @@ summary: AFXストレージシステムで利用可能なONTAP 9.20.1に含ま�
 AFXストレージシステムで利用可能なONTAP 9.20.1に含まれる新機能について説明します。
 
 
-NOTE: AFXには、ONTAP 9.20.1で利用可能な新機能がいくつかあります。これらのうちいくつかはAFX固有のものですが、その他多くは共通の製品基盤から派生したものです。下記に説明するAFXの機能を確認することに加えて、以下も参照してください https://docs.netapp.com/us-en/ontap/release-notes/whats-new-9201.html["ONTAP 9.20.1の新機能"^]。
+NOTE: AFXには、ONTAP 9.20.1で利用可能な新機能がいくつかあります。これらのうちいくつかはAFX固有のものですが、その他多くは共通の製品基盤から派生したものです。下記に説明するAFXの機能を確認することに加えて、以下も参照してください https://docs.netapp.com/us-en/ontap/release-notes/index.html["ONTAP 9.20.1の新機能"^]。
 
 
 
