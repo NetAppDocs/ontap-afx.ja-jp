@@ -132,7 +132,7 @@ FPolicyは、ストレージ仮想マシン（SVM）上のファイルアクセ�
 
 詳細はこちらをご覧ください https://docs.netapp.com/us-en/ontap/nas-audit/supported-file-operation-filter-fpolicy-nfsv4-concept.html["ONTAP FPolicyがNFSv4で監視する、サポートされているファイル操作とフィルタの組み合わせ"^]。
 
-詳細はこちらをご覧ください https://docs.netapp.com/us-en/ontap/nas-audit/supported-file-operation-filter-fpolicy-s3-concept.html["FPolicyがS3で監視できるサポート対象のファイル操作とフィルタの組み合わせ"^]。
+詳細はこちらをご覧ください https://docs.netapp.com/us-en/ontap/nas-audit/supported-file-operation-filter-fpolicy-s3.html["FPolicyがS3で監視できるサポート対象のファイル操作とフィルタの組み合わせ"^]。
 
 
 
