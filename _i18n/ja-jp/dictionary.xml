@@ -2422,4 +2422,5 @@
   <block id="18770d28af8537961088ebf517a0919b" category="paragraph">System Managerは、AutoSupportの設定に関する問題の対処に役立つ、新しいAutoSupportアラートを表示します。</block>
   <block id="ce5b4b8e40877f3059210dd9eb2c728c" category="admonition">AFXには、ONTAP 9.20.1で利用可能な新機能がいくつかあります。これらのうちいくつかはAFX固有のものですが、その他多くは共通の製品基盤から派生したものです。下記に説明するAFXの機能を確認することに加えて、以下も参照してください<block ref="b9759575dd760b6d9ef8b5db42227b0c" category="inline-link-rx"></block>。</block>
   <block id="79498987844b3ce9d7ea24ee59238d91" category="paragraph">詳細はこちらをご覧ください<block ref="69a372dbedd0136addf9b2f90e089772" category="inline-link-rx"></block>。</block>
+  <block id="e015d52f5af649e8f16b423c0bfdc794" category="paragraph">ONTAP AFXクラスタを32ノード規模で展開でき、エンタープライズ機能を完全にサポートし、従来は小規模なAFX導入環境でのみ利用可能だった機能と同等の機能を提供します。これにより、特にAI/MLのトレーニングやデータパイプラインを運用している企業のお客様は、エンタープライズデータサービスを犠牲にすることなく、より大規模で高密度なストレージクラスタを構築できるようになります。AFXは、階層化、データ保護、スナップショット、レジリエンシなど、ユニファイドONTAPの適用可能なすべての機能を継承します。NASおよびオブジェクトプロトコルのサポート（NFS、SMB、S3、FlexGroup、およびFlexCacheを含む）は、HAおよびリカバリワークフローとともにこの規模で検証されており、お客様のAFX環境が拡大しても信頼性の高い運用を保証します。</block>
 </blocks>
